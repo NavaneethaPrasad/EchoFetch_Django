@@ -1,0 +1,57 @@
+.navbar {
+    padding: 15px 20px;
+    background-color: #f8f9fa; /* Light background for better visibility */
+}
+
+/* EcoFetch brand styling */
+.navbar-brand {
+    font-size: 40px;  /* Increased size */
+    font-weight: bold;
+    color: green !important;
+}
+
+/* Align navbar items to the right */
+.navbar-nav {
+    margin-left: auto;
+
+    gap: 30px; /* Increased spacing */
+}
+
+/* Style for navigation links */
+.nav-link,
+.dropdown-item {
+    color: black !important; /* Set text color */
+    font-weight: bold;
+    transition: color 0.3s ease, background-color 0.3s ease; /* Smooth effect */
+}
+
+/* Hover effect for nav links and dropdown items */
+.nav-link:hover,
+.dropdown-item:hover {
+    color: darkgreen !important;
+    background-color: rgba(0, 128, 0, 0.1); /* Light green background */
+    border-radius: 5px;
+}
+
+/* Dropdown menu styling */
+.dropdown-menu {
+    border-radius: 10px; /* Rounded corners */
+    border: none; /* Remove border */
+    padding: 10px 0;
+}
+
+/* Make dropdown items look like nav-links */
+.dropdown-menu .dropdown-item {
+    text-align: center;
+    padding: 10px 15px;
+}
+
+/* Style the dropdown toggle */
+.nav-item.dropdown .nav-link {
+    padding-right: 15px;
+}
+
+/* Ensure the dropdown menu opens smoothly */
+.dropdown-menu {
+    transition: all 0.3s ease-in-out;
+}

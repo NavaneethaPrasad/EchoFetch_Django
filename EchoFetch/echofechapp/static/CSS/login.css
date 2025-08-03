@@ -1,0 +1,55 @@
+/* Make the container smaller */
+.container {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Make the heading larger */
+h4 {
+    font-size: 2rem; /* Increase the font size */
+    font-weight: bold;
+    text-align: center;
+    color:green;
+}
+
+/* Increase the size of labels and align input fields in the same row */
+form .form-label {
+    display: inline-block;
+    width: 200px; /* Adjust label width */
+    font-size: 1.2rem; /* Increase font size */
+    text-align: left;
+    margin-right: 10px;
+}
+
+/* Adjust the input and textarea fields */
+form input, form textarea, form select {
+    display: inline-block;
+    width: 50%; /* Reduce input field size */
+    padding: 8px;
+    font-size: 1rem;
+}
+
+/* Style the button */
+button.btn-primary {
+    background-color: green; /* Brown color */
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    text-align: center;
+}
+
+/* Hover effect for the button */
+button.btn-primary:hover {
+    background-color:  #7c0909; /* Slightly lighter brown */
+    transform: scale(1.05);
+}
+
+/* Make textarea fill the width */
+form textarea {
+    width: calc(100% - 170px); /* Align with input fields */
+    resize: none; /* Prevent resizing for consistency */
+}

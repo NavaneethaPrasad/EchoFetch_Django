@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+{% load static %}
+<head>
+  <meta charset="UTF-8">
+  <title>Edit Profile</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <div class="container mt-5">
+    <div class="card p-4">
+      <h4 class="text-center">Edit Profile</h4>
+      <form method="POST" enctype="multipart/form-data">
+        {% csrf_token %}
+        <div class="mb-3">
+          <label for="username" class="form-label">Name</label>
+          <input type="text" class="form-control" name="username" id="username" value="{{ user.user_name }}" required>
+        </div>
+        <div class="mb-3">
+          <label for="useraddress" class="form-label">Address</label>
+          <textarea class="form-control" id="useraddress" name="useraddress" required>{{ user.user_address }}</textarea>
+        </div>
+        <div class="mb-3">
+          <label for="useremail" class="form-label">Email</label>
+          <input type="email" class="form-control" name="useremail" id="useremail" value="{{ user.user_email }}" required>
+        </div>
+        <div class="mb-3">
+          <label for="userphone" class="form-label">Phone</label>
+          <input type="text" class="form-control" name="userphone" id="userphone" value="{{ user.user_phone }}" required>
+        </div>
+        <div class="mb-3">
+          <label for="userimage" class="form-label">Profile Photo</label><br>
+          {% if user.user_image %}
+            <img src="{{ user.user_image.url }}" alt="Current photo" style="width:100px;height:100px;"><br>
+          {% endif %}
+          <input type="file" class="form-control mt-2" name="userimage" id="userimage">
+        </div>
+        <button type="submit" class="btn btn-success">Update Profile</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
